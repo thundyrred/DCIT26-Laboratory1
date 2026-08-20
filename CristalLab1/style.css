@@ -1,0 +1,62 @@
+body {
+    background-image: url('stuff/bg.jpg'); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    overflow: hidden;
+
+}
+
+@font-face {
+    font-family: 'Daydream';
+    src: url("stuff/Daydream DEMO.otf") format("opentype");
+}
+
+@font-face {
+    font-family: 'Kindergarten';
+    src: url("stuff/Kindergarten.ttf") format("truetype");
+}
+
+.whole {
+    width: 700px;
+    height: 350px;
+    margin: 200px auto;
+    background-color: #fcfeff; 
+    border: 5px solid #7026a9;
+    border-style: ridge;
+    border-radius: 30px;
+}
+
+.KAngel {
+    position: relative;
+    top: -80px;
+    left: -140px;
+}
+
+.about {
+    position: relative;
+    top: -315px;
+    left: 260px;
+}
+
+.about h3 {
+    position: relative;
+    top: 10px;
+    font-family: 'Kindergarten';
+    margin: 2px;
+    letter-spacing: 1px;
+
+}
+
+
+.about h1 {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    font-family: 'Daydream';
+    font-size: 25px;
+    color: #7026a9;
+
+}
+
