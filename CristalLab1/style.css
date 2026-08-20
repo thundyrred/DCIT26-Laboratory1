@@ -1,11 +1,10 @@
-body {
+body.KAngelBody {
     background-image: url('stuff/bg.jpg'); 
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
     text-align: center;
     overflow: hidden;
-
 }
 
 @font-face {
@@ -29,15 +28,15 @@ body {
 }
 
 .KAngel {
-    position: relative;
-    top: -80px;
+      position: relative;
+    top: 40px;
     left: -140px;
 }
 
 .about {
     position: relative;
-    top: -315px;
-    left: 260px;
+    top: -190px;
+    left: 120px;
 }
 
 .about h3 {
@@ -46,7 +45,6 @@ body {
     font-family: 'Kindergarten';
     margin: 2px;
     letter-spacing: 1px;
-
 }
 
 
@@ -56,7 +54,34 @@ body {
     left: 20px;
     font-family: 'Daydream';
     font-size: 25px;
-    color: #7026a9;
+    color: #eb72c9;
+}
 
+.button{
+    position: relative;
+    top: -183px;
+    left: 140px;
+    
+}
+
+body.AmeBody {
+    background-image: url('stuff/bgame.jpg'); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    overflow: hidden;
+}
+
+.Ame {
+    position: relative;
+    top: 40px;
+    left: -140px;
+}
+
+.cat {
+    position: relative;
+    top: -190px;
+    left: 125px;
 }
 
